@@ -1,0 +1,24 @@
+#Python Turtle Animation
+
+import turtle as t
+import colorsys
+
+t.bgcolor("black")
+t.speed(0)
+t.hideturtle()
+
+h = 0
+
+for i in range(200):
+    color = colorsys.hsv_to_rgb(h,1,1)
+    t.color(color)
+    t.circle(i,90)
+    t.left(45)
+    h += 0.005
+    
+
+
+
+
+
+    
